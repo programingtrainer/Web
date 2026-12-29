@@ -1,0 +1,34 @@
+[Mon Dec 28 14:36:48 2026] PHP 8.5.14 Development Server (http://localhost:2525) started
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56052 Accepted
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56052 [302]: GET /
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56052 Closing
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56066 Accepted
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56066 [200]: GET /login.php
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56066 Closing
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56078 Accepted
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56086 Accepted
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56078 [200]: GET /assets/css/bootstrap.min.css
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56086 [200]: GET /assets/css/style.css
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56086 Closing
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56078 Closing
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56096 Accepted
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56096 [302]: GET /favicon.ico
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56096 Closing
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56102 Accepted
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56102 [200]: GET /login.php
+[Mon Dec 28 14:37:01 2026] 127.0.0.1:56102 Closing
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:56988 Accepted
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:56988 [200]: POST /login.php
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:56988 Closing
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:56990 Accepted
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57004 Accepted
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:56990 [200]: GET /assets/css/bootstrap.min.css
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:56990 Closing
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57004 [200]: GET /assets/css/style.css
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57004 Closing
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57008 Accepted
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57008 [302]: GET /favicon.ico
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57008 Closing
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57018 Accepted
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57018 [200]: GET /login.php
+[Mon Dec 28 14:37:22 2026] 127.0.0.1:57018 Closing

@@ -1,0 +1,211 @@
+[Mon Dec 28 15:01:51 2026] PHP 8.5.14 Development Server (http://localhost:2525) started
+[Mon Dec 28 15:01:51 2026] 127.0.0.1:49648 Accepted
+[Mon Dec 28 15:01:51 2026] 127.0.0.1:49648 [200]: POST /receiver.php
+[Mon Dec 28 15:01:51 2026] 127.0.0.1:49648 Closing
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49662 Accepted
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49662 [200]: GET /templates/normal_data/index.html
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49674 Accepted
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49662 Closing
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49674 [200]: GET /assets/js/client.min.js
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49674 Closing
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49688 Accepted
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49690 Accepted
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49688 [200]: GET /assets/js/jquery.min.js
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49690 [200]: GET /assets/js/loc.js
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49688 Closing
+[Mon Dec 28 15:01:52 2026] 127.0.0.1:49690 Closing
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49700 Accepted
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49704 Accepted
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49700 [200]: GET /templates/normal_data/favicon1.ico
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49704 [200]: GET /templates/normal_data/favicon0.ico
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49700 Closing
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49704 Closing
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49710 Accepted
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49710 [200]: POST /templates/normal_data/handler.php
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49710 Closing
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49726 Accepted
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49726 [200]: POST /receiver.php
+[Mon Dec 28 15:01:53 2026] 127.0.0.1:49726 Closing
+[Mon Dec 28 15:01:55 2026] 127.0.0.1:49740 Accepted
+[Mon Dec 28 15:01:55 2026] 127.0.0.1:49740 [200]: POST /receiver.php
+[Mon Dec 28 15:01:55 2026] 127.0.0.1:49740 Closing
+[Mon Dec 28 15:01:57 2026] 127.0.0.1:49756 Accepted
+[Mon Dec 28 15:01:57 2026] 127.0.0.1:49756 [200]: POST /receiver.php
+[Mon Dec 28 15:01:57 2026] 127.0.0.1:49756 Closing
+[Mon Dec 28 15:01:59 2026] 127.0.0.1:40426 Accepted
+[Mon Dec 28 15:01:59 2026] 127.0.0.1:40426 [200]: POST /receiver.php
+[Mon Dec 28 15:01:59 2026] 127.0.0.1:40426 Closing
+[Mon Dec 28 15:02:01 2026] 127.0.0.1:40428 Accepted
+[Mon Dec 28 15:02:01 2026] 127.0.0.1:40428 [200]: POST /receiver.php
+[Mon Dec 28 15:02:01 2026] 127.0.0.1:40428 Closing
+[Mon Dec 28 15:02:03 2026] 127.0.0.1:40436 Accepted
+[Mon Dec 28 15:02:03 2026] 127.0.0.1:40436 [200]: POST /receiver.php
+[Mon Dec 28 15:02:03 2026] 127.0.0.1:40436 Closing
+[Mon Dec 28 15:02:05 2026] 127.0.0.1:40446 Accepted
+[Mon Dec 28 15:02:05 2026] 127.0.0.1:40446 [200]: POST /receiver.php
+[Mon Dec 28 15:02:05 2026] 127.0.0.1:40446 Closing
+[Mon Dec 28 15:02:07 2026] 127.0.0.1:40460 Accepted
+[Mon Dec 28 15:02:07 2026] 127.0.0.1:40460 [200]: POST /receiver.php
+[Mon Dec 28 15:02:07 2026] 127.0.0.1:40460 Closing
+[Mon Dec 28 15:02:09 2026] 127.0.0.1:48702 Accepted
+[Mon Dec 28 15:02:09 2026] 127.0.0.1:48702 [200]: POST /receiver.php
+[Mon Dec 28 15:02:09 2026] 127.0.0.1:48702 Closing
+[Mon Dec 28 15:02:11 2026] 127.0.0.1:48714 Accepted
+[Mon Dec 28 15:02:11 2026] 127.0.0.1:48714 [200]: POST /receiver.php
+[Mon Dec 28 15:02:11 2026] 127.0.0.1:48714 Closing
+[Mon Dec 28 15:02:13 2026] 127.0.0.1:48720 Accepted
+[Mon Dec 28 15:02:13 2026] 127.0.0.1:48720 [200]: POST /receiver.php
+[Mon Dec 28 15:02:13 2026] 127.0.0.1:48720 Closing
+[Mon Dec 28 15:02:14 2026] 127.0.0.1:48734 Accepted
+[Mon Dec 28 15:02:14 2026] 127.0.0.1:48734 [200]: POST /receiver.php
+[Mon Dec 28 15:02:14 2026] 127.0.0.1:48734 Closing
+[Mon Dec 28 15:02:16 2026] 127.0.0.1:48746 Accepted
+[Mon Dec 28 15:02:16 2026] 127.0.0.1:48746 [200]: POST /receiver.php
+[Mon Dec 28 15:02:16 2026] 127.0.0.1:48746 Closing
+[Mon Dec 28 15:02:18 2026] 127.0.0.1:48762 Accepted
+[Mon Dec 28 15:02:18 2026] 127.0.0.1:48762 [200]: POST /receiver.php
+[Mon Dec 28 15:02:18 2026] 127.0.0.1:48762 Closing
+[Mon Dec 28 15:02:20 2026] 127.0.0.1:35658 Accepted
+[Mon Dec 28 15:02:20 2026] 127.0.0.1:35658 [200]: POST /receiver.php
+[Mon Dec 28 15:02:20 2026] 127.0.0.1:35658 Closing
+[Mon Dec 28 15:02:22 2026] 127.0.0.1:35674 Accepted
+[Mon Dec 28 15:02:22 2026] 127.0.0.1:35674 [200]: POST /receiver.php
+[Mon Dec 28 15:02:22 2026] 127.0.0.1:35674 Closing
+[Mon Dec 28 15:02:24 2026] 127.0.0.1:35688 Accepted
+[Mon Dec 28 15:02:24 2026] 127.0.0.1:35688 [200]: POST /receiver.php
+[Mon Dec 28 15:02:24 2026] 127.0.0.1:35688 Closing
+[Mon Dec 28 15:02:27 2026] 127.0.0.1:35698 Accepted
+[Mon Dec 28 15:02:27 2026] 127.0.0.1:35698 [200]: POST /receiver.php
+[Mon Dec 28 15:02:27 2026] 127.0.0.1:35698 Closing
+[Mon Dec 28 15:02:29 2026] 127.0.0.1:57400 Accepted
+[Mon Dec 28 15:02:29 2026] 127.0.0.1:57400 [200]: POST /receiver.php
+[Mon Dec 28 15:02:29 2026] 127.0.0.1:57400 Closing
+[Mon Dec 28 15:02:31 2026] 127.0.0.1:57416 Accepted
+[Mon Dec 28 15:02:31 2026] 127.0.0.1:57416 [200]: POST /receiver.php
+[Mon Dec 28 15:02:31 2026] 127.0.0.1:57416 Closing
+[Mon Dec 28 15:02:33 2026] 127.0.0.1:57422 Accepted
+[Mon Dec 28 15:02:33 2026] 127.0.0.1:57422 [200]: POST /receiver.php
+[Mon Dec 28 15:02:33 2026] 127.0.0.1:57422 Closing
+[Mon Dec 28 15:02:35 2026] 127.0.0.1:57428 Accepted
+[Mon Dec 28 15:02:35 2026] 127.0.0.1:57428 [200]: POST /receiver.php
+[Mon Dec 28 15:02:35 2026] 127.0.0.1:57428 Closing
+[Mon Dec 28 15:02:37 2026] 127.0.0.1:57434 Accepted
+[Mon Dec 28 15:02:37 2026] 127.0.0.1:57434 [200]: POST /receiver.php
+[Mon Dec 28 15:02:37 2026] 127.0.0.1:57434 Closing
+[Mon Dec 28 15:02:39 2026] 127.0.0.1:47598 Accepted
+[Mon Dec 28 15:02:39 2026] 127.0.0.1:47598 [200]: POST /receiver.php
+[Mon Dec 28 15:02:39 2026] 127.0.0.1:47598 Closing
+[Mon Dec 28 15:02:41 2026] 127.0.0.1:47612 Accepted
+[Mon Dec 28 15:02:41 2026] 127.0.0.1:47612 [200]: POST /receiver.php
+[Mon Dec 28 15:02:41 2026] 127.0.0.1:47612 Closing
+[Mon Dec 28 15:02:42 2026] 127.0.0.1:47620 Accepted
+[Mon Dec 28 15:02:42 2026] 127.0.0.1:47620 [200]: POST /receiver.php
+[Mon Dec 28 15:02:42 2026] 127.0.0.1:47620 Closing
+[Mon Dec 28 15:02:44 2026] 127.0.0.1:47632 Accepted
+[Mon Dec 28 15:02:44 2026] 127.0.0.1:47632 [200]: POST /receiver.php
+[Mon Dec 28 15:02:44 2026] 127.0.0.1:47632 Closing
+[Mon Dec 28 15:02:46 2026] 127.0.0.1:47642 Accepted
+[Mon Dec 28 15:02:46 2026] 127.0.0.1:47642 [200]: POST /receiver.php
+[Mon Dec 28 15:02:46 2026] 127.0.0.1:47642 Closing
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36846 Accepted
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36846 [200]: POST /receiver.php
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36846 Closing
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36852 Accepted
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36852 [200]: GET /templates/normal_data/index.html
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36852 Closing
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36856 Accepted
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36864 Accepted
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36856 [200]: GET /assets/js/client.min.js
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36856 Closing
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36864 [200]: GET /assets/js/jquery.min.js
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36872 Accepted
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36864 Closing
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36872 [200]: GET /assets/js/loc.js
+[Mon Dec 28 15:02:49 2026] 127.0.0.1:36872 Closing
+[Mon Dec 28 15:02:50 2026] 127.0.0.1:36880 Accepted
+[Mon Dec 28 15:02:50 2026] 127.0.0.1:36880 [200]: POST /templates/normal_data/handler.php
+[Mon Dec 28 15:02:50 2026] 127.0.0.1:36880 Closing
+[Mon Dec 28 15:02:51 2026] 127.0.0.1:36892 Accepted
+[Mon Dec 28 15:02:51 2026] 127.0.0.1:36892 [200]: POST /receiver.php
+[Mon Dec 28 15:02:51 2026] 127.0.0.1:36892 Closing
+[Mon Dec 28 15:02:53 2026] 127.0.0.1:36898 Accepted
+[Mon Dec 28 15:02:53 2026] 127.0.0.1:36898 [200]: POST /receiver.php
+[Mon Dec 28 15:02:53 2026] 127.0.0.1:36898 Closing
+[Mon Dec 28 15:02:55 2026] 127.0.0.1:36914 Accepted
+[Mon Dec 28 15:02:55 2026] 127.0.0.1:36914 [200]: POST /receiver.php
+[Mon Dec 28 15:02:55 2026] 127.0.0.1:36914 Closing
+[Mon Dec 28 15:02:56 2026] 127.0.0.1:36928 Accepted
+[Mon Dec 28 15:02:56 2026] 127.0.0.1:36928 [200]: POST /receiver.php
+[Mon Dec 28 15:02:56 2026] 127.0.0.1:36928 Closing
+[Mon Dec 28 15:02:58 2026] 127.0.0.1:36944 Accepted
+[Mon Dec 28 15:02:58 2026] 127.0.0.1:36944 [200]: POST /receiver.php
+[Mon Dec 28 15:02:58 2026] 127.0.0.1:36944 Closing
+[Mon Dec 28 15:03:00 2026] 127.0.0.1:60338 Accepted
+[Mon Dec 28 15:03:00 2026] 127.0.0.1:60338 [200]: POST /receiver.php
+[Mon Dec 28 15:03:00 2026] 127.0.0.1:60338 Closing
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60352 Accepted
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60352 [200]: POST /receiver.php
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60352 Closing
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60364 Accepted
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60364 [200]: GET /templates/weather/index.html
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60380 Accepted
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60364 Closing
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60380 [200]: GET /assets/js/client.min.js
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60380 Closing
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60390 Accepted
+[Mon Dec 28 15:03:03 2026] 127.0.0.1:60398 Accepted
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60400 Accepted
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60404 Accepted
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60390 [200]: GET /assets/js/jquery.min.js
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60390 Closing
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60398 [200]: GET /assets/js/feather.min.js
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60400 [200]: GET /assets/js/location.js
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60404 [200]: GET /assets/js/loc.js
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60398 Closing
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60400 Closing
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60404 Closing
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60412 Accepted
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60412 [200]: POST /templates/weather/handler.php
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60412 Closing
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60418 Accepted
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60418 [302]: GET /favicon.ico
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60418 Closing
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60432 Accepted
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60432 [200]: GET /panel.php
+[Mon Dec 28 15:03:04 2026] 127.0.0.1:60432 Closing
+[Mon Dec 28 15:03:05 2026] 127.0.0.1:60444 Accepted
+[Mon Dec 28 15:03:05 2026] 127.0.0.1:60444 [200]: POST /receiver.php
+[Mon Dec 28 15:03:05 2026] 127.0.0.1:60444 Closing
+[Mon Dec 28 15:03:07 2026] 127.0.0.1:60450 Accepted
+[Mon Dec 28 15:03:07 2026] 127.0.0.1:60450 [200]: POST /receiver.php
+[Mon Dec 28 15:03:07 2026] 127.0.0.1:60450 Closing
+[Mon Dec 28 15:03:09 2026] 127.0.0.1:45182 Accepted
+[Mon Dec 28 15:03:09 2026] 127.0.0.1:45182 [200]: POST /receiver.php
+[Mon Dec 28 15:03:09 2026] 127.0.0.1:45182 Closing
+[Mon Dec 28 15:03:11 2026] 127.0.0.1:45192 Accepted
+[Mon Dec 28 15:03:11 2026] 127.0.0.1:45192 [200]: POST /receiver.php
+[Mon Dec 28 15:03:11 2026] 127.0.0.1:45192 Closing
+[Mon Dec 28 15:03:13 2026] 127.0.0.1:45196 Accepted
+[Mon Dec 28 15:03:13 2026] 127.0.0.1:45196 [200]: POST /receiver.php
+[Mon Dec 28 15:03:13 2026] 127.0.0.1:45196 Closing
+[Mon Dec 28 15:03:14 2026] 127.0.0.1:45208 Accepted
+[Mon Dec 28 15:03:14 2026] 127.0.0.1:45208 [200]: POST /receiver.php
+[Mon Dec 28 15:03:14 2026] 127.0.0.1:45208 Closing
+[Mon Dec 28 15:03:16 2026] 127.0.0.1:45218 Accepted
+[Mon Dec 28 15:03:16 2026] 127.0.0.1:45218 [200]: POST /receiver.php
+[Mon Dec 28 15:03:16 2026] 127.0.0.1:45218 Closing
+[Mon Dec 28 15:03:18 2026] 127.0.0.1:45222 Accepted
+[Mon Dec 28 15:03:18 2026] 127.0.0.1:45222 [200]: POST /receiver.php
+[Mon Dec 28 15:03:18 2026] 127.0.0.1:45222 Closing
+[Mon Dec 28 15:03:20 2026] 127.0.0.1:38274 Accepted
+[Mon Dec 28 15:03:20 2026] 127.0.0.1:38274 [200]: POST /receiver.php
+[Mon Dec 28 15:03:20 2026] 127.0.0.1:38274 Closing
+[Mon Dec 28 15:03:22 2026] 127.0.0.1:38278 Accepted
+[Mon Dec 28 15:03:22 2026] 127.0.0.1:38278 [200]: POST /receiver.php
+[Mon Dec 28 15:03:22 2026] 127.0.0.1:38278 Closing
+[Mon Dec 28 15:03:24 2026] 127.0.0.1:38290 Accepted
+[Mon Dec 28 15:03:24 2026] 127.0.0.1:38290 [200]: POST /receiver.php
+[Mon Dec 28 15:03:24 2026] 127.0.0.1:38290 Closing
+[Mon Dec 28 15:03:26 2026] 127.0.0.1:38296 Accepted
+[Mon Dec 28 15:03:26 2026] 127.0.0.1:38296 [200]: POST /receiver.php
+[Mon Dec 28 15:03:26 2026] 127.0.0.1:38296 Closing
